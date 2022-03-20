@@ -1,5 +1,3 @@
-# Sanctions Timeline
-
 ## Introduction
 
 This page documents the Western response to Russia's invasion of Ukraine. The focus is exclusively on primary source material. In compiling these resources, care was taken to ensure each resource was archived. This has been accomplished via the following means:
