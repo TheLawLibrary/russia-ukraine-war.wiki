@@ -9,7 +9,7 @@ This page documents the Western response to Russia's invasion of Ukraine. The fo
 * Saving local copies of documents originally appearing as PDF documents (and also archiving these original PDF documents on the Internet Archive&rsquo;s Wayback Machine) **[LP]**; and
 * Identifying places where the resources are posted in multiple places (<i>e.g.</i>, an Executive Order posted on the White House&rsquo;s website and subsequently published in the Federal Register), reprinted, or hosted parallelly, and archiving these resources in the same manner.
 
-# Monday, February 21, 2022
+## Monday, February 21, 2022
 Russian President Vladimir Putin appears on Russian state television to deliver a speech in which he recognizes the “independence and sovereignty” of the Donetsk People’s Republic and the Lugansk People’s Republic, both of which are located in the Donbas region of southeastern Ukraine. 
 1. Address by the President of the Russian Federation (Feb. 21, 2022) [[O](http://en.kremlin.ru/events/president/news/67828)/[IA](https://web.archive.org/web/20220223044930/http://en.kremlin.ru/events/president/news/67828)/[AT](https://archive.ph/WgD7u)/[PP](https://thelawlibrary.github.io/russia-ukraine-war/files/2022-02-21-ru-putin-speech.pdf)/[HR](https://thelawlibrary.github.io/russia-ukraine-war/files/2022-02-21-ru-putin-speech.html)].
 
